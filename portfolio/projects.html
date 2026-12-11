@@ -8,27 +8,34 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <header>
         <h1>Portfolio Website</h1>
         <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰ Menu</button>
         <nav>
             <ul class="navmenu">
-                <li><a href="index.html">Home</a></li>
+                 <a href="index.html">Home</a>
                 <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
+                <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
                 <li><a href="contacts.html">Contacts</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
         <h2>My Projects</h2>
 
         <section class="project-grid">
             <article class="card">
-                <img src="images/project1.jpg" alt="Screenshot of Project 1">
+                <img src="images/project-1.jpg" alt="Screenshot of Project 1">
                 <h3>Project One</h3>
-                <p>A short description of what this project is and what you did.</p>
+                <p>
+                    A baon tracker project that allows the user to track their monthly expenses and income.
+                    Users can add, edit, and delete transactions, as well as view their transaction history and generate reports.
+                </p>
             </article>
 
             <article class="card">
